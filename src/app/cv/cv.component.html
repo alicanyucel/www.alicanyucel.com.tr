@@ -1,0 +1,13 @@
+<div class="no-print fixed top-6 right-6 z-50 flex flex-col gap-3">
+  <button (click)="printCV()" class="bg-slate-900 text-white px-6 py-3 rounded-full font-bold shadow-xl flex items-center gap-3 hover:bg-orange-500 transition-all uppercase text-xs tracking-widest">
+    <i class="fas fa-print"></i> PDF OLARAK KAYDET
+  </button>
+  <button (click)="readCV('cv-summary')" class="bg-orange-500 text-white px-6 py-3 rounded-full font-bold shadow-xl flex items-center gap-3 hover:bg-slate-900 transition-all uppercase text-xs tracking-widest">
+    <i class="fas fa-volume-up"></i> SESLİ OKUMA
+  </button>
+</div>
+
+<div class="cv-container">
+  <app-left-panel></app-left-panel>
+  <app-right-panel></app-right-panel>
+</div>

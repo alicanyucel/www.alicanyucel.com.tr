@@ -1,0 +1,11 @@
+<header class="mb-12">
+  <h1 class="hero-title">{{ profile.name.split(' ')[0] }} <span class="text-orange-500">{{ profile.name.split(' ')[1] }} {{ profile.name.split(' ')[2] }}</span></h1>
+  <p class="font-header text-lg tracking-[0.4em] text-slate-400 font-light">{{ profile.title }}</p>
+  <div class="summary-box" id="cv-summary">
+    {{ profile.summary }}
+  </div>
+</header>
+
+<app-experience></app-experience>
+<app-education></app-education>
+<app-achievements></app-achievements>

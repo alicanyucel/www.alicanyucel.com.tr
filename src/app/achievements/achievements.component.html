@@ -1,0 +1,10 @@
+<!-- Başarılar & İstatistikler -->
+<section class="mb-16">
+  <h2 class="section-title"><i class="fas fa-trophy text-orange-400"></i> Başarılar & İstatistikler</h2>
+  <div class="grid grid-cols-2 gap-4">
+    <div class="experience-card" *ngFor="let ach of achievements">
+      <h4 class="font-bold text-lg text-slate-800">{{ ach.title }}</h4>
+      <p class="mt-1 text-sm text-slate-600">{{ ach.value }}</p>
+    </div>
+  </div>
+</section>

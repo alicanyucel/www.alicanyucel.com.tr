@@ -1,0 +1,11 @@
+<!-- Eğitim -->
+<section class="mb-16">
+  <h2 class="section-title"><i class="fas fa-graduation-cap text-orange-400"></i> Eğitim</h2>
+  <div class="space-y-4">
+    <div class="experience-card" *ngFor="let edu of educations">
+      <h4 class="font-bold text-lg text-slate-800">{{ edu.degree }}</h4>
+      <p class="text-orange-500 font-bold text-sm">{{ edu.institution }}</p>
+      <span class="text-[10px] font-black text-slate-500 uppercase">{{ edu.period }}</span>
+    </div>
+  </div>
+</section>
